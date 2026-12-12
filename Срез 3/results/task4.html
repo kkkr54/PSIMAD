@@ -1,0 +1,67 @@
+<!doctype html><meta charset="utf-8"><title>Задание 4</title><style>body{margin:36px;font:18px Consolas,monospace;background:#101827;color:#eef3fb} h1{font: bold 26px Arial} pre{font:16px/1.5 Consolas,monospace;white-space:pre-wrap;background:#18263a;padding:20px;border-radius:8px}</style><h1>Задание 4. Подбор случайного леса</h1><p>Фактический результат выполнения Apache Spark 3.5.6</p><pre>{
+  &quot;train_ids&quot;: [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    11,
+    12
+  ],
+  &quot;test_ids&quot;: [
+    3,
+    7,
+    9,
+    10
+  ],
+  &quot;cv_auc&quot;: [
+    0.4166666666666667,
+    0.625,
+    0.4166666666666667,
+    0.625
+  ],
+  &quot;grid&quot;: [
+    {
+      &quot;maxDepth&quot;: 2,
+      &quot;numTrees&quot;: 5
+    },
+    {
+      &quot;maxDepth&quot;: 2,
+      &quot;numTrees&quot;: 10
+    },
+    {
+      &quot;maxDepth&quot;: 4,
+      &quot;numTrees&quot;: 5
+    },
+    {
+      &quot;maxDepth&quot;: 4,
+      &quot;numTrees&quot;: 10
+    }
+  ],
+  &quot;best_depth&quot;: 2,
+  &quot;best_trees&quot;: 10,
+  &quot;test_auc&quot;: null,
+  &quot;predictions&quot;: [
+    {
+      &quot;id&quot;: 3,
+      &quot;quality&quot;: 1,
+      &quot;prediction&quot;: 0.0
+    },
+    {
+      &quot;id&quot;: 7,
+      &quot;quality&quot;: 1,
+      &quot;prediction&quot;: 0.0
+    },
+    {
+      &quot;id&quot;: 9,
+      &quot;quality&quot;: 1,
+      &quot;prediction&quot;: 0.0
+    },
+    {
+      &quot;id&quot;: 10,
+      &quot;quality&quot;: 1,
+      &quot;prediction&quot;: 1.0
+    }
+  ]
+}</pre>
