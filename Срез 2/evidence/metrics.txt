@@ -1,0 +1,63 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 190.0
+python_gc_objects_collected_total{generation="1"} 71.0
+python_gc_objects_collected_total{generation="2"} 0.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 33.0
+python_gc_collections_total{generation="1"} 2.0
+python_gc_collections_total{generation="2"} 0.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="12",patchlevel="16",version="3.12.16"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 1.85606144e+08
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 2.60096e+07
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79706280681e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 0.55
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 6.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 1.048576e+06
+# HELP lab_events_total Общее количество событий
+# TYPE lab_events_total counter
+lab_events_total 21.0
+# HELP lab_events_created Общее количество событий
+# TYPE lab_events_created gauge
+lab_events_created 1.7970628086092057e+09
+# HELP lab_temperature_celsius Температура в градусах Цельсия
+# TYPE lab_temperature_celsius gauge
+lab_temperature_celsius 20.961171226745186
+# HELP lab_load_percent Смоделированная загрузка в процентах
+# TYPE lab_load_percent gauge
+lab_load_percent 94.19022660433191
+# HELP lab_operation_duration_seconds Продолжительность операции
+# TYPE lab_operation_duration_seconds histogram
+lab_operation_duration_seconds_bucket{le="0.01"} 0.0
+lab_operation_duration_seconds_bucket{le="0.025"} 0.0
+lab_operation_duration_seconds_bucket{le="0.05"} 4.0
+lab_operation_duration_seconds_bucket{le="0.1"} 10.0
+lab_operation_duration_seconds_bucket{le="0.2"} 19.0
+lab_operation_duration_seconds_bucket{le="0.3"} 21.0
+lab_operation_duration_seconds_bucket{le="0.5"} 21.0
+lab_operation_duration_seconds_bucket{le="+Inf"} 21.0
+lab_operation_duration_seconds_count 21.0
+lab_operation_duration_seconds_sum 2.4844774720000373
+# HELP lab_operation_duration_seconds_created Продолжительность операции
+# TYPE lab_operation_duration_seconds_created gauge
+lab_operation_duration_seconds_created 1.797062808609442e+09
